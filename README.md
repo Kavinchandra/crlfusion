@@ -1,4 +1,6 @@
-# Deep Seeing Through Sensors: Camera–Radar–LiDAR Fusion via Point-Cloud Projection for Multi-Task Learning
+# Deep Seeing Through Sensors
+
+## Camera–Radar–LiDAR Fusion via Point-Cloud Projection for Multi-Task Learning
 
 **[Kavin Chandrasekaran](https://scholar.google.com/citations?user=FMeH0ZkAAAAJ&hl=en)<sup>1</sup>, [Sorin Grigorescu](https://scholar.google.com/citations?user=3TsU0iMAAAAJ&hl=en)<sup>1,2</sup>**
 
