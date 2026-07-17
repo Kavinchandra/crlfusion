@@ -25,6 +25,8 @@ Denser LiDAR points (yellow) and sparser radar points (pink) are projected onto 
   <img src="images/crlprojection.gif" div align=left>
 </p> 
 
+
+
 ## Fusion Architecture
 Deep Seeing through sensors: Early fusion is performed using inputs from (a) the camera, (b) a sparse radar point cloud, and (c) a dense LiDAR point cloud. The encoder comprises a pre-encoder followed by four ResNet-50-style blocks, whose output feature maps are denoted as x0, x1, x2, and x3. A thick purple arrow indicates the connection from the encoder to the decoder, through which the encoded features are upsampled to higher spatial resolutions. The dashed lines indicate skip connections that preserve spatial information.
 <p align="center">
@@ -81,6 +83,7 @@ A video like this should pop up, where the ground truth (left) and predictions (
 <p align="center">
   <img src="images/results.gif" div align=left>
 </p>
+
 
 
 ### Computational complexity
