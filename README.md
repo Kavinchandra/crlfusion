@@ -21,11 +21,9 @@ Autonomous vehicles require robust perception systems to operate safely under di
 ## Data Visualization
 Denser LiDAR points (yellow) and sparser radar points (pink) are projected onto the corresponding camera frames as shown in the below video. The projection results reveal that, in certain frames, the radar point cloud exhibits a noticeable offset. This misalignment is likely attributable to the original sensor calibration.
 
-<p align="center">
-  <img src="images/crlprojection.gif" div align=left>
+<p align="left">
+  <img src="images/crlprojection.gif">
 </p> 
-
-
 
 ## Fusion Architecture
 Deep Seeing through sensors: Early fusion is performed using inputs from (a) the camera, (b) a sparse radar point cloud, and (c) a dense LiDAR point cloud. The encoder comprises a pre-encoder followed by four ResNet-50-style blocks, whose output feature maps are denoted as x0, x1, x2, and x3. A thick purple arrow indicates the connection from the encoder to the decoder, through which the encoded features are upsampled to higher spatial resolutions. The dashed lines indicate skip connections that preserve spatial information.
@@ -80,10 +78,9 @@ $ python 3-Test.py
 ```
 A video like this should pop up, where the ground truth (left) and predictions (right) are overlayed on to the camera frames. Free space segmentation in green, and object detection is shown in red:
 
-<p align="center">
-  <img src="images/results.gif" div align=left>
+<p align="left">
+  <img src="images/results.gif">
 </p>
-
 
 
 ### Computational complexity
