@@ -22,7 +22,7 @@ Autonomous vehicles require robust perception systems to operate safely under di
 Denser LiDAR points (yellow) and sparser radar points (pink) are projected onto the corresponding camera frames as shown in the below video. The projection results reveal that, in certain frames, the radar point cloud exhibits a noticeable offset. This misalignment is likely attributable to the original sensor calibration.
 
 <p align="center">
-  <img src="images/crlprojection.gif" div align=center>
+  <img src="images/crlprojection.gif" div align=left>
 </p> 
 
 ## Fusion Architecture
@@ -79,7 +79,7 @@ $ python 3-Test.py
 A video like this should pop up, where the ground truth (left) and predictions (right) are overlayed on to the camera frames. Free space segmentation in green, and object detection is shown in red:
 
 <p align="center">
-  <img src="images/results.gif" div align=center>
+  <img src="images/results.gif" div align=left>
 </p>
 
 
