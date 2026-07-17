@@ -90,5 +90,14 @@ To compute Frames Per Second (FPS), please load the trained model and run:
 ```bash
 $ python 4-FPS.py
 ```
+
+## Conclusion and Further research
+- The current work focuses on binary classification. Future research is to extend these models to multi-class settings, which will require large-scale, high-quality, temporally synchronized multimodal datasets with precise annotations. 
+- The development of a comprehensive, diverse multimodal benchmark dataset would therefore be a critical step toward accelerating progress and enabling more rigorous evaluation of advanced fusion and multi-task learning methods.
+
+## Acknowledgments
+- Thanks to Elektrobit Automotive GmbH for their continous support.
+- Visit our previous works: [REFNet](https://github.com/tue-mps/refnet/) and [REFNet++](https://github.com/tue-mps/refnetplusplus/).
+
 ## License
 This repo is released under the BSD 3-Clause License.
