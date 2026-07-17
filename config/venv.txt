@@ -1,0 +1,15 @@
+# run the following to setup the virtual environment without conda:
+
+python3.9 -m venv /home/kavin/Desktop/pythonenvs/sipsgit
+source /home/kavin/Desktop/pythonenvs/sipsgit/bin/activate
+pip install torch==1.12.1+cu113 torchvision==0.13.1+cu113 torchaudio==0.12.1   --extra-index-url https://download.pytorch.org/whl/cu113
+pip install --upgrade pip
+python -c "import torch; print(torch.__version__); print(torch.cuda.is_available()); print(torch.version.cuda)"
+pip3 install pkbar
+pip3 install tensorboard
+pip3 install pandas
+pip3 install shapely
+pip3 install opencv-python
+pip3 install scipy
+pip3 install scikit-learn
+pip3 install numpy==1.23
