@@ -9,6 +9,7 @@
 
 ## News
 - **(2026/07/16)** Accepted to IEEE SiPS 2026!
+- **(2026/11/04)** [Paper](https://arxiv.org/abs/2611.03942)
 
 ## Overview
 Camera-Radar-LiDAR early fusion by concatenation performing vehicle detection and free space segmentation simultaneously. The predicted free drivable space is in green and the detected vehicles in blue.
